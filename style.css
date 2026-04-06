@@ -28,6 +28,7 @@ header {
 header img {
   width: 1.5em;
   height: 1.5em;
+  margin-right: 0.5em;
 }
 header p {
   margin-right: auto;
