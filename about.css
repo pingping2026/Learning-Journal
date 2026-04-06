@@ -1,0 +1,18 @@
+.about-post {
+  grid-column: 1 / -1;
+  padding: 0 1em;
+}
+.profile-image {
+  padding: 2em 0;
+  width:12rem;
+  border-radius: 50%;
+  display: block;
+  margin: 2em auto 0 auto; 
+}
+@media (min-width: 650px) {
+  .about-post {
+    display: flex;
+    align-items: center;
+    gap: 2em;
+  }
+}
